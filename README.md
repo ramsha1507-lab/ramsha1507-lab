@@ -3,18 +3,15 @@
 
 # Ramsha Tamanna
 
-
-<div align="center">
-
 ### Exploring technology, embracing creativity & building my own path.
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1200&color=6C9BCF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;NCC+Air+Wing+Cadet;Dancer+%7C+Creative+Mind;Curious+Learner+%7C+Aspiring+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1200&color=B47AA5&center=true&vCenter=true&width=650&lines=Computer+Science+Student;NCC+Air+Wing+Cadet;Dancer+%7C+Creative+Mind;Curious+Learner+%7C+Aspiring+Developer" alt="Typing SVG" />
 
 </div>
 
 ---
 
-<img align="right" width="230" src="https://tenor.com/view/typing-keyboard-computer-work-writing-gif-713426837090376336" alt="Animated typing on keyboard" />
+<img align="right" width="230" src="https://gifdb.com/images/branded/high/cat-girl-sticker-5d37syfkdza3y0yi.gif" alt="Cute cartoon girl at her desk" />
 
 ## About Me
 
@@ -97,10 +94,10 @@ I'm always happy to connect with fellow students, developers, creators and peopl
   <a href="https://github.com/ramsha1507-lab">
     <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/ramsha-tamanna-152619414/">
+  <a href="YOUR_LINKEDIN_PROFILE_URL">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://unstop.com/u/ramshaxe73007">
+  <a href="YOUR_UNSTOP_PROFILE_URL">
     <img src="https://img.shields.io/badge/Unstop-5B47D1?style=for-the-badge&logoColor=white" />
   </a>
 </p>
