@@ -1,94 +1,115 @@
 
-<!-- INTRO -->
-<h1 align="center">Hey there! 👋 I'm Ramsha Tamanna</h1>
+<div align="center">
 
-<h3 align="center">
-  ✨ Curious Mind | Future Developer | Big Dreamer ✨
-</h3>
+# Ramsha Tamanna
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&pause=1000&color=BB86FC&center=true&vCenter=true&width=600&lines=First+Year+BSc+Physical+Science+%7C+CS;NCC+Air+Wing+Cadet+%E2%9C%88%EF%B8%8F;Dancer+%7C+Skateboarding+Enthusiast;Learning%2C+Growing+%26+Building+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
+### Exploring technology, embracing creativity & building my own path.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ramsha1507-lab&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1200&color=B47AA5&center=true&vCenter=true&width=650&lines=Computer+Science+Student;NCC+Air+Wing+Cadet;Dancer+%7C+Creative+Mind;Curious+Learner+%7C+Aspiring+Developer" alt="Typing SVG" />
+
+</div>
 
 ---
 
-## 💫 About Me
+<img align="right" width="230" src="https://gifdb.com/images/branded/high/cat-girl-sticker-5d37syfkdza3y0yi.gif" alt="Cute cartoon girl at her desk" />
 
-🎓 First-year **BSc Physical Science with Computer Science** student at **Deshbandhu College, University of Delhi**.
+## About Me
 
-✈️ Proud NCC Air Wing Cadet.
+Hello! I'm **Ramsha**, a first-year undergraduate student pursuing **B.Sc. Physical Science with Computer Science** at **Deshbandhu College, University of Delhi**.
 
-💃 Member of **D Squad**, my college dance society.
+I'm at the beginning of my journey in technology, driven by curiosity, ambition and a genuine interest in learning new things.
 
-💻 Currently exploring programming, computer science and technology.
+I enjoy exploring different fields, meeting people, exchanging ideas and taking up experiences that challenge me to grow.
 
-🛹 Love skateboarding, dancing and trying new things.
+Outside academics, I'm actively involved in extracurricular activities and love finding creative ways to express myself.
 
-🗣️ A curious mind, an enthusiastic learner and probably someone who can yap about almost anything!
+- Currently exploring programming and computer science.
+- Proud member of the **NCC Air Wing**.
+- Part of **D Squad**, my college dance society.
+- Interested in aviation, technology and creative pursuits.
+- Enjoy dancing, skateboarding and meaningful conversations.
+- Always curious about something new.
 
-🚀 Ambitious, open to opportunities and always ready to learn something new.
+<br clear="right"/>
 
 ---
 
-## 💻 Tech Stack & Tools
+## Education
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,html,css,js,python,vscode,git,github&perline=5" />
+**Deshbandhu College | University of Delhi**
+
+B.Sc. Physical Science with Computer Science  
+First Year | Undergraduate Student
+
+---
+
+## Technical Interests
+
+I'm currently developing my foundation in programming and technology.
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=cpp,html,css,javascript,git,github,vscode" />
 </p>
 
-*Currently learning and exploring these technologies as I grow.*
+**Areas I'm exploring:**
+- Programming fundamentals
+- Object-Oriented Programming
+- Web Development
+- Problem Solving
+- Technology and Innovation
 
 ---
 
-## 🌱 Currently Working On
+## Beyond Academics
 
-- Strengthening my programming fundamentals.
-- Exploring Computer Science.
-- Improving my problem-solving skills.
-- Learning by building small projects.
-- Exploring new opportunities and experiences.
+I believe there's more to learning than what's inside a classroom.
 
----
-
-## 🎀 Beyond the Screen
-
-<p align="center">
-  💃 Dance &nbsp; | &nbsp; ✈️ NCC Air Wing &nbsp; | &nbsp; 🛹 Skateboarding
-</p>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="220" alt="Working on a computer" />
-</p>
-
-I believe college is about more than just academics. I love being involved in different activities, meeting new people, learning new skills and collecting experiences along the way.
+| Interest | What it means to me |
+|---|---|
+| NCC Air Wing | Discipline, leadership and teamwork |
+| Dance – D Squad | Creativity, expression and collaboration |
+| Skateboarding | Trying new things and enjoying the process |
+| Communication | Connecting with people and exchanging ideas |
+| Aviation | A long-term interest and an ambition that inspires me |
 
 ---
 
-## 📊 GitHub Stats
+## A Little About My Personality
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ramsha1507-lab&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramsha1507-lab&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+Curious by nature, expressive by choice and ambitious by mindset.
+
+I enjoy public speaking, participating in activities, learning from people and stepping outside my comfort zone.
+
+I can go from discussing technology to talking about dance, aviation or absolutely random things. There's always something to learn and probably something to yap about!
+
+I value consistency, creativity, teamwork and the willingness to keep improving.
 
 ---
 
-## 🤝 Let's Connect!
+## Let's Connect
+
+I'm always happy to connect with fellow students, developers, creators and people who enjoy learning and building new things.
 
 <p align="center">
   <a href="https://github.com/ramsha1507-lab">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ramsha-tamanna-152619414/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://unstop.com/u/ramshaxe73007">
+    <img src="https://img.shields.io/badge/Unstop-5B47D1?style=for-the-badge&logoColor=white" />
   </a>
 </p>
 
 ---
 
-<h3 align="center">✨ Still learning. Still growing. Just getting started. 🚀</h3>
+<div align="center">
 
-<p align="center">
-  <i>Thanks for visiting my little corner of GitHub!</i> 💜
-</p>
+### Still curious. Always evolving. Just getting started.
+
+*Thanks for stopping by!*
+
+</div>
+
+<!-- GIF credit: GIFDB - https://gifdb.com/gif/cat-girl-sticker-5d37syfkdza3y0yi.html -->
