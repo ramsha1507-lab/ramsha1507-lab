@@ -3,15 +3,18 @@
 
 # Ramsha Tamanna
 
+
+<div align="center">
+
 ### Exploring technology, embracing creativity & building my own path.
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1200&color=B47AA5&center=true&vCenter=true&width=650&lines=Computer+Science+Student;NCC+Air+Wing+Cadet;Dancer+%7C+Creative+Mind;Curious+Learner+%7C+Aspiring+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1200&color=6C9BCF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;NCC+Air+Wing+Cadet;Dancer+%7C+Creative+Mind;Curious+Learner+%7C+Aspiring+Developer" alt="Typing SVG" />
 
 </div>
 
 ---
 
-<img align="right" width="230" src="https://gifdb.com/images/branded/high/cat-girl-sticker-5d37syfkdza3y0yi.gif" alt="Cute cartoon girl at her desk" />
+<img align="right" width="230" src="https://media.tenor.com/REPLACE_WITH_DIRECT_GIF_URL.gif" alt="Animated typing on keyboard" />
 
 ## About Me
 
