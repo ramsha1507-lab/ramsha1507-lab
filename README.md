@@ -14,7 +14,7 @@
 
 ---
 
-<img align="right" width="230" src="https://media.tenor.com/REPLACE_WITH_DIRECT_GIF_URL.gif" alt="Animated typing on keyboard" />
+<img align="right" width="230" src="https://tenor.com/view/typing-keyboard-computer-work-writing-gif-713426837090376336" alt="Animated typing on keyboard" />
 
 ## About Me
 
